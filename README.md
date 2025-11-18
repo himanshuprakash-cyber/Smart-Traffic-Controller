@@ -15,14 +15,14 @@ Algorithm Used :
 1. Weighted Green Time Calculation
 The core logic dynamically adjusts the green signal duration for each direction based on how many cars, buses, trucks, rickshaws, and bikes are waiting at the signal.
 
-Each vehicle type is assigned an average crossing time:
-Car: 2 seconds
-Bike: 1 second
-Rickshaw: 2.25 seconds
-Bus: 2.5 seconds
-Truck: 2.5 seconds
+       Each vehicle type is assigned an average crossing time:
+                Car: 2 seconds
+                Bike: 1 second
+                Rickshaw: 2.25 seconds
+                Bus: 2.5 seconds
+                Truck: 2.5 seconds
 
-Green time is calculated as: 
+       Green time is calculated as: 
                  Green Time = [(No. * Time-crossing)Car + (No. * Time-crossing)Bike + (No. * Time-crossing)Rickshaw + (No. * Time crossing) Bus (No. * Time-crossing)Truck /(No. of lanes - 1)]
 
 
