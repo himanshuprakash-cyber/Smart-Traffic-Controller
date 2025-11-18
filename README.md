@@ -23,7 +23,7 @@ The core logic dynamically adjusts the green signal duration for each direction 
                 Truck: 2.5 seconds
 
        Green time is calculated as: 
-                 Green Time = [(No. * Time-crossing)Car + (No. * Time-crossing)Bike + (No. * Time-crossing)Rickshaw + (No. * Time crossing) Bus (No. * Time-crossing)Truck /(No. of lanes - 1)]
+                 Green Time = [(No. * Time-crossing)Car + (No. * Time-crossing)Bike + (No. * Time-crossing)Rickshaw + (No. * Time crossing) Bus (No. * Time-crossing)Truck /(No. of lanes + 1)]
 
 
 2. Round-Robin and Timer-based Signal Switching
@@ -33,3 +33,11 @@ Threaded timers handle signal countdown and automatically trigger the switch fro
 3. Queue Management and Vehicle Movement
 Each lane/direction maintains a queue of vehicles.
 Vehicles only move if the signal in their direction is green; turning and lane discipline use conditional logic for animation and collision avoidance.
+
+Requirements:
+1.     Python 3.11.5
+2.     pip install pygame==2.6.1
+
+
+
+
